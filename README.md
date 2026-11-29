@@ -11,8 +11,8 @@ Die Hinweise bilden die aktuelle App ab: Google-Anmeldung, Testbeitritte und UTC
 Apps der Tester, lokale Paketprüfung, direkte Icon-Abrufe und Bildcache sowie Kontolöschung.
 Febas stellt Domain, Webspace, API und Datenbank bereit. GitHub Pages hostet nur diese Seite.
 
-Name und E-Mail-Adresse des Verantwortlichen sind veröffentlicht. Die Postanschrift wird auf
-Wunsch des Betreibers später ergänzt. Konkrete Hosting-Log- und Backup-Fristen sowie die
+Name und E-Mail-Adresse des Verantwortlichen sind veröffentlicht. Die vom Betreiber am
+29.11.2026 bestätigte Postanschrift ist in Deutsch und Englisch ergänzt. Konkrete Hosting-Log- und Backup-Fristen sowie die
 vertragliche Auftragsverarbeitung werden nicht aus allgemeinen Anbieter-Webseiten erfunden.
 
 Geprüfte Anbieterquellen, Stand 15. November 2026:

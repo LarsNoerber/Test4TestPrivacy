@@ -3,7 +3,7 @@
     "privacySections": [
       {
         "title": "1. Verantwortlicher und Kontakt",
-        "body": "Verantwortlicher für Test4Test: Lars Nörber.\nDatenschutz-Kontakt: codling@gmx.de.\nDie Postanschrift wird noch ergänzt."
+        "body": "Verantwortlicher für Test4Test: Lars Nörber.\nPostanschrift: Kastanienallee 16, 64653 Lorsch, Deutschland.\nDatenschutz-Kontakt: codling@gmx.de."
       },
       {
         "title": "2. Welche Daten verarbeitet Test4Test?",
@@ -35,7 +35,7 @@
       },
       {
         "title": "9. Aktualisierungen",
-        "body": "Freiwillige Testerinnerungen kannst du in den Einstellungen einschalten und jederzeit wieder ausschalten. Ab Android 13 ist dafür die Benachrichtigungsberechtigung erforderlich. Die App plant die Erinnerung zur gewählten lokalen Uhrzeit, standardmäßig 18 Uhr; Android kann sie verzögern. Vor der Anzeige fragt die App über die bestehende authentifizierte API deine aktuellen Tests ab und berücksichtigt nur aktive Tests ohne Check-in am aktuellen UTC-Datum. Bei fehlender Verbindung wird der Versuch verschoben. Aktivierungszustand und Datum der letzten Meldung werden lokal gespeichert und beim Abmelden gelöscht; geplante Erinnerungen und die vorhandene Meldung werden entfernt. Es wird kein Push-Dienst und kein zusätzliches Nutzerkonto verwendet. Die Benachrichtigung nennt die Anzahl offener Tagestests und öffnet beim Antippen deine Testliste. Nach dem heutigen Check-in aller aktiven Tests wird eine vorhandene Meldung entfernt.\nDiese Hinweise werden bei Änderungen an App-Funktionen oder bestätigten Hosting-Angaben aktualisiert. Die Postanschrift sowie noch nicht bestätigte Hosting- und Aufbewahrungsangaben werden ergänzt. Fragen zu Verarbeitung und Rechten: codling@gmx.de."
+        "body": "Freiwillige Testerinnerungen kannst du in den Einstellungen einschalten und jederzeit wieder ausschalten. Ab Android 13 ist dafür die Benachrichtigungsberechtigung erforderlich. Die App plant die Erinnerung zur gewählten lokalen Uhrzeit, standardmäßig 18 Uhr; Android kann sie verzögern. Vor der Anzeige fragt die App über die bestehende authentifizierte API deine aktuellen Tests ab und berücksichtigt nur aktive Tests ohne Check-in am aktuellen UTC-Datum. Bei fehlender Verbindung wird der Versuch verschoben. Aktivierungszustand und Datum der letzten Meldung werden lokal gespeichert und beim Abmelden gelöscht; geplante Erinnerungen und die vorhandene Meldung werden entfernt. Es wird kein Push-Dienst und kein zusätzliches Nutzerkonto verwendet. Die Benachrichtigung nennt die Anzahl offener Tagestests und öffnet beim Antippen deine Testliste. Nach dem heutigen Check-in aller aktiven Tests wird eine vorhandene Meldung entfernt.\nDiese Hinweise werden bei Änderungen an App-Funktionen oder bestätigten Hosting-Angaben aktualisiert. Noch nicht bestätigte Hosting- und Aufbewahrungsangaben werden ergänzt. Fragen zu Verarbeitung und Rechten: codling@gmx.de."
       },
       {
         "title": "Nachrichtenregeln und Meldungsprüfung",
@@ -71,7 +71,7 @@
     "privacySections": [
       {
         "title": "1. Controller and Contact",
-        "body": "Controller responsible for Test4Test: Lars Nörber.\nPrivacy contact: codling@gmx.de.\nThe postal address will be added."
+        "body": "Controller responsible for Test4Test: Lars Nörber.\nPostal address: Kastanienallee 16, 64653 Lorsch, Germany.\nPrivacy contact: codling@gmx.de."
       },
       {
         "title": "2. What Data Does Test4Test Process?",
@@ -103,7 +103,7 @@
       },
       {
         "title": "9. Updates",
-        "body": "You can enable optional tester reminders in Settings and turn them off at any time. Android 13 and later also requires notification permission. The app schedules the reminder for the selected local time, 6 p.m. by default; Android may delay it. Before displaying it, the app requests your current tests through the existing authenticated API and includes only active tests without a check-in for the current UTC date. If offline, it retries later. The enabled state and date of the last reminder are stored locally and cleared on sign-out; scheduled reminders and the existing notification are removed. No push service or additional account is used. The notification shows the number of outstanding daily tests and opens your test list when tapped. An existing reminder is removed after you check in to all active tests for the day.\nThis notice is updated when app features change or hosting details are confirmed. The postal address and unconfirmed hosting and retention details will be added. Questions about processing or your rights: codling@gmx.de."
+        "body": "You can enable optional tester reminders in Settings and turn them off at any time. Android 13 and later also requires notification permission. The app schedules the reminder for the selected local time, 6 p.m. by default; Android may delay it. Before displaying it, the app requests your current tests through the existing authenticated API and includes only active tests without a check-in for the current UTC date. If offline, it retries later. The enabled state and date of the last reminder are stored locally and cleared on sign-out; scheduled reminders and the existing notification are removed. No push service or additional account is used. The notification shows the number of outstanding daily tests and opens your test list when tapped. An existing reminder is removed after you check in to all active tests for the day.\nThis notice is updated when app features change or hosting details are confirmed. Unconfirmed hosting and retention details will be added. Questions about processing or your rights: codling@gmx.de."
       },
       {
         "title": "Message rules and report review",
